@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Info Type="StartUp" Visible="0" Icon="" File="scripts/init/unload_workspace.m" Name="unload_workspace">
+    <Extension Value="0e144afe-48de-46f1-bbfa-2154fca2e5f8" Name="StartUpPrev"/>
+</Info>
